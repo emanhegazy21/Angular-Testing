@@ -22,12 +22,12 @@ export class HeroServiceForLab {
     return this.http.get<Ihero[]>(this.heroesUrl)
   }
 
-  
+
   /** PUT: update the hero on the server */
   updateHero (hero: Ihero): Observable<any> {
     return this.http.put(this.heroesUrl, hero, httpOptions)
   }
-  
 
-  
+
+
 }
